@@ -1,0 +1,14 @@
+.kairosync-table td{vertical-align:top}
+.kairosync-inline{display:inline-block;margin:0 4px 4px 0}
+.kairosync-result{margin-top:8px}
+.kairosync-result ul{margin:6px 0 0 18px;list-style:disc}
+.kairosync-result .ks-ok{color:#1a7f37}
+.kairosync-result .ks-fail{color:#b32d2e}
+tr.kairosync-error td{background:#fcf0f1}
+tr.kairosync-warning td{background:#fcf9e8}
+.kairosync-preview{max-width:960px;margin-top:12px}
+.kairosync-review-notice .button{margin-right:6px}
+.kairosync-review-notice-wcadmin{margin:12px 20px 8px;padding:12px;border-left:4px solid #72aee6;background:#fff}
+.kairosync-health-notice .button{margin-right:6px}
+.kairosync-health-notice-wcadmin{margin:12px 20px 8px;padding:12px;border-left:4px solid #d63638;background:#fff}
+.kairosync-catalog-warnings ul{margin:6px 0 0 18px;list-style:disc}
